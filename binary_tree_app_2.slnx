@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="binary_tree_app_2/binary_tree_app_2.vcxproj" />
+</Solution>
